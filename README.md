@@ -147,4 +147,4 @@ This project is licensed under the MIT License.
 
 ---
 
-Made with ❤️ by the UniTranslater team
+Made by Premaram Fagoriya

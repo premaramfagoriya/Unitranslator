@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# documentation files (not needed for GitHub)
+*.md
+!README.md
+!package.json
+
+# database
+*.db
+*.db-journal
+
+# IDE
+.vscode/
+.idea/
